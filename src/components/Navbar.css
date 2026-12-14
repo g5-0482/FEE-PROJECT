@@ -1,0 +1,234 @@
+/* ==================================
+   FITTRACK NAVBAR — PURPLE THEME
+================================== */
+
+.navbar {
+    --purple: #7c3aed;
+    --purple-dark: #5b21b6;
+    --purple-deep: #3b176e;
+    --purple-soft: #f3eeff;
+    --purple-border: #e8ddfb;
+    --nav-text: #55476f;
+    --nav-muted: #9689ac;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px 18px 20px;
+    background: #ffffff;
+    border-right: 1px solid var(--purple-border);
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+.navbar *,
+.navbar *::before,
+.navbar *::after {
+    box-sizing: border-box;
+}
+
+
+/* Brand */
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 7px 30px;
+    cursor: pointer;
+}
+
+.navbar-logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #925cff, #6425cf);
+    box-shadow: 0 5px 14px rgba(124, 58, 237, 0.24);
+}
+
+.navbar-brand h2 {
+    margin: 0 0 3px;
+    color: var(--purple-deep);
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.navbar-brand span {
+    display: block;
+    color: var(--nav-muted);
+    font-size: 10px;
+}
+
+
+/* Menu heading */
+
+.nav-section-label {
+    margin: 5px 10px 14px;
+    color: #a095b6;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+
+/* Navigation links */
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.navbar .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 14px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    color: var(--nav-text);
+    background: transparent;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--purple-dark);
+    background: #f8f5ff;
+    transform: translateX(2px);
+}
+
+.navbar .nav-link.active {
+    color: #6d28d9;
+    background: var(--purple-soft);
+    border-color: #e7dcff;
+    font-weight: 750;
+    box-shadow: 0 3px 10px rgba(124, 58, 237, 0.06);
+}
+
+.nav-icon {
+    flex-shrink: 0;
+    color: #9580bc;
+}
+
+.navbar .nav-link.active .nav-icon {
+    color: var(--purple);
+}
+
+
+/* Bottom section */
+
+.sidebar-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: auto;
+    padding-top: 28px;
+}
+
+
+/* Motivation card */
+
+.sidebar-tip {
+    padding: 16px 14px;
+    border: 1px solid var(--purple-border);
+    border-radius: 15px;
+    background: linear-gradient(145deg, #f8f5ff, #f0e8ff);
+}
+
+.sidebar-tip-icon {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--purple);
+}
+
+.sidebar-tip strong {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--purple-deep);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.sidebar-tip p {
+    margin: 0;
+    color: #83739d;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* Logout */
+
+.navbar .logout-btn {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 11px;
+    width: 100%;
+    min-height: 43px;
+    padding: 11px 14px;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    background: transparent;
+    color: #827391;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.navbar .logout-btn:hover {
+    color: #6d28d9;
+    background: #f3eeff;
+    border-color: #e8ddfb;
+}
+
+
+/* Keyboard accessibility */
+
+.navbar-logo:focus-visible,
+.navbar .nav-link:focus-visible,
+.navbar .logout-btn:focus-visible {
+    outline: 3px solid #b99aff;
+    outline-offset: 3px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .navbar {
+        min-height: auto;
+        padding: 16px 13px;
+    }
+    .navbar-logo {
+        padding-bottom: 20px;
+    }
+    .nav-links {
+        gap: 5px;
+    }
+    .sidebar-bottom {
+        margin-top: 20px;
+        padding-top: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navbar *,
+    .navbar *::before,
+    .navbar *::after {
+        transition: none !important;
+    }
+}

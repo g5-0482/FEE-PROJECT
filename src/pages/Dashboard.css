@@ -1,0 +1,1111 @@
+
+/* ======================================
+   FITTRACK - PURPLE & WHITE DASHBOARD
+====================================== */
+
+.ft-dashboard {
+  --purple: #7135d5;
+  --purple-dark: #4c1d95;
+  --purple-light: #f2ebff;
+  --purple-border: #eee7fa;
+  --text: #211638;
+  --muted: #81768f;
+
+  width: 100%;
+  max-width: 1700px;
+  margin: auto;
+  padding: 22px 2.5%;
+  color: var(--text);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background: #faf9fd;
+}
+
+.ft-dashboard * {
+  box-sizing: border-box;
+}
+
+.ft-dashboard a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.ft-dashboard button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* WELCOME SECTION */
+
+.ft-welcome {
+  min-height: 125px;
+  padding: 20px 25px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border: 1px solid var(--purple-border);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 45% 50%, #e8dcff, transparent 24%),
+    linear-gradient(110deg, #f0e9ff, #ffffff 75%);
+}
+
+.ft-welcome h1 {
+  font-size: clamp(23px, 2.2vw, 34px);
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+  color: #25163c;
+}
+
+.ft-welcome h1 span {
+  color: var(--purple);
+}
+
+.ft-welcome p {
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.ft-date-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.ft-date-box > strong {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  border-radius: 17px;
+  background: white;
+  border: 1px solid var(--purple-border);
+  color: var(--purple-dark);
+  font-size: 27px;
+  box-shadow: 0 4px 12px #7135d510;
+}
+
+.ft-date-box div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 14px;
+}
+
+.ft-date-box span {
+  color: var(--muted);
+}
+
+.ft-start-main,
+.ft-purple-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 0;
+  border-radius: 30px;
+  background: linear-gradient(120deg, #8548ed, #5720b7);
+  color: white !important;
+  font-weight: 700;
+  box-shadow: 0 6px 16px #7135d52a;
+  transition: 0.2s;
+}
+
+.ft-start-main {
+  min-width: 210px;
+  padding: 16px 23px;
+}
+
+.ft-start-main:hover,
+.ft-purple-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 20px #7135d540;
+}
+
+.ft-start-main span {
+  font-size: 21px;
+}
+
+/* FOUR COLUMN GRID */
+
+.ft-dashboard-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.08fr)
+    minmax(0, 1.08fr)
+    minmax(0, 1fr)
+    minmax(0, 0.82fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.ft-column {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* COMMON CARDS */
+
+.ft-card {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid var(--purple-border);
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 4px 14px rgba(58, 32, 94, 0.045);
+  overflow: hidden;
+}
+
+.ft-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.ft-card-heading h3 {
+  font-size: 14px;
+  font-weight: 750;
+  color: #251b35;
+}
+
+.ft-card-heading > a {
+  color: var(--purple);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ft-card-heading > a:hover {
+  color: var(--purple-dark);
+}
+
+/* SUGGESTED WORKOUT */
+
+.ft-suggested-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 92px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(115deg, #442078, #8a4be8);
+  color: white !important;
+}
+
+.ft-suggested-card img {
+  width: 34%;
+  height: 92px;
+  object-fit: cover;
+}
+
+.ft-suggested-card div {
+  flex: 1;
+  min-width: 0;
+}
+
+.ft-suggested-card h4 {
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.ft-suggested-card p {
+  font-size: 10px;
+  color: #eee5ff;
+}
+
+.ft-suggested-card > span {
+  width: 27px;
+  height: 27px;
+  margin-right: 10px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: white;
+  color: var(--purple);
+  font-size: 24px;
+}
+
+/* BODY AREAS */
+
+.ft-body-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.ft-body-item {
+  text-align: center;
+  min-width: 0;
+}
+
+.ft-body-item div {
+  height: 76px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 7px;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #f8f5ff, #eee5ff);
+  font-size: 30px;
+  transition: 0.2s;
+}
+
+.ft-body-item:hover div {
+  transform: translateY(-3px);
+  background: #e6d8ff;
+}
+
+.ft-body-item span {
+  font-size: 11px;
+  font-weight: 650;
+}
+
+/* WORKOUT SCHEDULE */
+
+.ft-schedule {
+  display: flex;
+  flex-direction: column;
+}
+
+.ft-schedule-item {
+  min-height: 68px;
+  display: grid;
+  grid-template-columns: 12px 72px minmax(0, 1fr) 25px;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  border-bottom: 1px solid #f1edf6;
+}
+
+.ft-schedule-item:last-child {
+  border-bottom: 0;
+}
+
+.ft-timeline-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--purple);
+  position: relative;
+  z-index: 1;
+}
+
+.ft-schedule-item:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 40px;
+  height: 38px;
+  width: 2px;
+  background: #e2d4fa;
+}
+
+.ft-schedule-item time {
+  font-size: 10px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.ft-schedule-item b {
+  font-size: 11px;
+}
+
+.ft-schedule-item p {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.ft-check,
+.ft-empty-check {
+  width: 21px;
+  height: 21px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.ft-check {
+  background: var(--purple);
+  color: white;
+  font-size: 12px;
+}
+
+.ft-empty-check {
+  border: 2px solid #e0d6ed;
+}
+
+/* ACTIVE BANNER */
+
+.ft-active-banner {
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  border-radius: 17px;
+  overflow: hidden;
+  background: linear-gradient(110deg, #5724b1, #9b6bea);
+  color: white !important;
+}
+
+.ft-active-banner img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  opacity: 0.48;
+}
+
+.ft-active-banner div {
+  position: relative;
+  padding-left: 17px;
+}
+
+.ft-active-banner h2 {
+  font-size: 19px;
+}
+
+.ft-active-banner > span {
+  position: absolute;
+  right: 15px;
+  top: 43px;
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--purple);
+  background: white;
+  font-size: 24px;
+}
+
+/* TRENDING WORKOUT */
+
+.ft-trending-card {
+  position: relative;
+  height: 250px;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #261936;
+}
+
+.ft-trending-card > img,
+.ft-featured-card > img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+}
+
+.ft-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(16, 10, 27, 0.95),
+    rgba(16, 10, 27, 0.05) 100%
+  );
+}
+
+.ft-trending-content {
+  position: absolute;
+  inset: auto 15px 15px;
+  color: white;
+}
+
+.ft-level,
+.ft-featured-overlay > span {
+  display: inline-block;
+  padding: 5px 11px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+  background: #8956d9;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.ft-trending-content h2 {
+  font-size: 21px;
+  margin-bottom: 6px;
+}
+
+.ft-trending-content > p {
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+.ft-purple-button {
+  padding: 10px 17px;
+  font-size: 11px;
+}
+
+.ft-workout-meta {
+  display: flex;
+  gap: 18px;
+  margin-top: 15px;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+/* FEATURED */
+
+.ft-featured-card {
+  position: relative;
+  height: 165px;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #291a3d;
+}
+
+.ft-featured-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  color: white;
+  background: linear-gradient(
+    0deg,
+    rgba(23, 13, 39, 0.94),
+    rgba(23, 13, 39, 0.02)
+  );
+}
+
+.ft-featured-overlay h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.ft-featured-overlay p,
+.ft-featured-overlay b {
+  font-size: 11px;
+  margin-bottom: 7px;
+}
+
+/* NUTRITION BANNER */
+
+.ft-nutrition-banner {
+  height: 125px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #f1eaff;
+}
+
+.ft-nutrition-banner > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.38;
+}
+
+.ft-nutrition-banner > div {
+  position: relative;
+  padding: 13px;
+  max-width: 85%;
+}
+
+.ft-nutrition-banner h3 {
+  font-size: 15px;
+  color: var(--purple-dark);
+  margin-bottom: 5px;
+}
+
+.ft-nutrition-banner p {
+  font-size: 10px;
+  margin-bottom: 10px;
+}
+
+/* CATEGORY */
+
+.ft-category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.ft-category-item {
+  text-align: center;
+  min-width: 0;
+}
+
+.ft-category-item div {
+  width: 57px;
+  height: 57px;
+  max-width: 100%;
+  margin: auto auto 7px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f2ebff;
+  color: var(--purple);
+  border: 1px solid #e7dcfb;
+  font-size: 23px;
+  transition: 0.2s;
+}
+
+.ft-category-item:hover div {
+  background: #e2d3ff;
+  transform: translateY(-3px);
+}
+
+.ft-category-item span {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* FOCUS IMAGE */
+
+.ft-focus-card {
+  padding-bottom: 10px;
+}
+
+.ft-focus-image {
+  position: relative;
+  height: 430px;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #f1eaff;
+}
+
+.ft-focus-image > img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+}
+
+.ft-focus-content {
+  position: absolute;
+  inset: auto 15px 15px;
+  padding: 12px;
+  border-radius: 13px;
+  background: linear-gradient(
+    0deg,
+    rgba(255,255,255,0.98),
+    rgba(255,255,255,0.08)
+  );
+}
+
+.ft-focus-content > span {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 7px 13px;
+  border-radius: 20px;
+  background: var(--purple);
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.ft-focus-content h2 {
+  font-size: 21px;
+  max-width: 180px;
+  margin-bottom: 5px;
+}
+
+.ft-focus-content p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+/* ACTIVITY CARD */
+
+.ft-activity-stat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0ebf7;
+}
+
+.ft-activity-stat div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.ft-activity-stat div span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.ft-activity-stat div strong {
+  font-size: 19px;
+}
+
+.ft-activity-stat button {
+  border: 0;
+  border-radius: 20px;
+  padding: 8px 12px;
+  background: var(--purple-light);
+  color: var(--purple);
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.ft-walking-message {
+  font-size: 11px;
+  color: var(--purple);
+}
+
+/* STREAK */
+
+.ft-streak-card {
+  text-align: center;
+  padding: 18px 12px;
+}
+
+.ft-streak-icon {
+  font-size: 44px;
+}
+
+.ft-streak-card > h1 {
+  color: var(--purple);
+  font-size: 30px;
+  margin-top: -5px;
+}
+
+.ft-streak-card > h3 {
+  font-size: 13px;
+  margin: 5px 0 22px;
+}
+
+.ft-streak-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.ft-streak-days div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.ft-streak-days span {
+  font-size: 9px;
+  color: var(--muted);
+}
+
+.ft-streak-days b {
+  width: 23px;
+  height: 23px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eeeaf3;
+  font-size: 11px;
+}
+
+.ft-streak-days b.completed {
+  background: var(--purple);
+  color: white;
+}
+
+.ft-total-workouts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #eee8f5;
+}
+
+.ft-total-workouts strong {
+  font-size: 27px;
+}
+
+.ft-total-workouts span {
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.ft-total-workouts p {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+/* MEAL HISTORY */
+
+.ft-meal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ft-meal-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 6px;
+  border: 1px solid #f0eaf7;
+  border-radius: 13px;
+}
+
+.ft-meal-icon {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--purple-light);
+  font-size: 20px;
+}
+
+.ft-meal-item > div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+
+.ft-meal-item b {
+  display: block;
+  font-size: 10px;
+  margin-bottom: 4px;
+}
+
+.ft-meal-item p {
+  font-size: 9px;
+  color: var(--muted);
+}
+
+.ft-meal-item > span {
+  white-space: nowrap;
+  font-size: 10px;
+  color: #53456b;
+}
+
+/* CALORIE CHART */
+
+.ft-calorie-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.ft-calorie-summary strong {
+  font-size: 21px;
+}
+
+.ft-calorie-summary span {
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.ft-calorie-track {
+  width: 100%;
+  height: 9px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #eee8f7;
+}
+
+.ft-calorie-track div {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #a678f2, #5720b7);
+  transition: width 0.3s;
+}
+
+.ft-calorie-chart {
+  height: 110px;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  align-items: end;
+  gap: 8px;
+  padding-top: 15px;
+  margin-top: 10px;
+  border-bottom: 1px solid #eee8f5;
+}
+
+.ft-calorie-bar-column {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+}
+
+.ft-calorie-bar {
+  width: 65%;
+  min-height: 5px;
+  border-radius: 5px 5px 0 0;
+  background: linear-gradient(180deg, #a578ed, #6525c1);
+}
+
+.ft-calorie-bar-column span {
+  font-size: 9px;
+  color: var(--muted);
+}
+
+.ft-dashboard-footer {
+  padding: 20px 0 5px;
+  text-align: center;
+  color: var(--purple);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 1250px) {
+  .ft-dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ft-focus-image {
+    height: 380px;
+  }
+}
+
+@media (max-width: 700px) {
+  .ft-dashboard {
+    padding: 14px;
+  }
+
+  .ft-dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .ft-welcome {
+    flex-wrap: wrap;
+    padding: 17px;
+  }
+
+  .ft-welcome-text {
+    width: 100%;
+  }
+
+  .ft-date-box {
+    margin-right: auto;
+  }
+
+  .ft-start-main {
+    min-width: 0;
+    padding: 13px 17px;
+    font-size: 12px;
+  }
+
+  .ft-trending-card {
+    height: 240px;
+  }
+
+  .ft-focus-image {
+    height: 350px;
+  }
+
+  .ft-body-item div {
+    height: 85px;
+  }
+}
+
+/* =================================
+   FUNCTIONAL WORKOUT PLAN
+================================= */
+
+.ft-plan-progress {
+  background: #f0e8ff;
+  color: #7135cc;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ft-schedule-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 12px 82px minmax(0, 1fr) 30px;
+  align-items: start;
+  gap: 12px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee8fa;
+}
+
+.ft-schedule-item:last-child {
+  border-bottom: none;
+}
+
+.ft-schedule-info {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.ft-schedule-info b {
+  color: #211344;
+  font-size: 14px;
+}
+
+.ft-schedule-info p {
+  margin: 0;
+  color: #88809e;
+  font-size: 12px;
+}
+
+.ft-schedule-info small {
+  color: #7736d9;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ft-schedule-item time {
+  font-size: 12px;
+  font-weight: 700;
+  color: #38215f;
+  padding-top: 2px;
+}
+
+.ft-timeline-dot {
+  width: 12px;
+  height: 12px;
+  background: #7736d9;
+  border-radius: 50%;
+  margin-top: 3px;
+  position: relative;
+}
+
+.ft-timeline-dot::after {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 85px;
+  background: #d9c8fa;
+  top: 12px;
+  left: 5px;
+}
+
+.ft-schedule-item:last-child .ft-timeline-dot::after {
+  display: none;
+}
+
+/* Action buttons */
+
+.ft-plan-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 7px;
+}
+
+.ft-plan-actions a,
+.ft-plan-actions button {
+  border: none;
+  border-radius: 20px;
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.ft-plan-actions a {
+  background: #f0e8ff;
+  color: #7135cc;
+}
+
+.ft-plan-actions a:hover {
+  background: #e5d6ff;
+}
+
+.ft-plan-actions button {
+  background: linear-gradient(135deg, #8244e8, #6028bd);
+  color: white;
+}
+
+.ft-plan-actions button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px #7135cc35;
+}
+
+.ft-plan-actions button:disabled {
+  background: #e9defa;
+  color: #7135cc;
+  cursor: default;
+}
+
+/* Completed workout */
+
+.ft-schedule-item.workout-completed {
+  background: #faf7ff;
+  border-radius: 12px;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.ft-check {
+  width: 27px;
+  height: 27px;
+  background: #7736d9;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.ft-empty-check {
+  width: 25px;
+  height: 25px;
+  border: 2px solid #dfd1f5;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+  .ft-schedule-item {
+    grid-template-columns: 12px 68px minmax(0, 1fr) 25px;
+    gap: 7px;
+  }
+
+  .ft-schedule-item time {
+    font-size: 10px;
+  }
+
+  .ft-schedule-info b {
+    font-size: 12px;
+  }
+
+  .ft-plan-actions a,
+  .ft-plan-actions button {
+    font-size: 10px;
+    padding: 7px 9px;
+  }
+
+  .ft-plan-progress {
+    font-size: 10px;
+    padding: 6px 8px;
+  }
+}
